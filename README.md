@@ -8,11 +8,16 @@
 
 ## 🧠 Sobre mim
 
-Me chamo Thierry Henry Botelho, tenho 19 anos e nasci e cresci em Jacarezinho/PR. Concluí o Ensino Médio no Colégio Estadual Luiz Setti, com formação técnica em Informática. Atualmente, estou cursando Engenharia de Software na Unifatecie.
 
-Atualmente, trabalho como **vendedor**, experiência que tem me ajudado a desenvolver habilidades como **comunicação, atendimento ao cliente, organização e resolução de problemas**. Ao mesmo tempo, estou me aprofundando cada vez mais na área de tecnologia, estudando **programação, desenvolvimento web, bancos de dados e engenharia de software**, buscando transformar meus conhecimentos em projetos práticos e evoluir constantemente como desenvolvedor.
+Olá! Sou Thierry Henry Botelho, estudante de Tecnologia em Sistemas para Internet (TSI) no IFPR, de Jacarezinho/PR.
 
-Neste GitHub, compartilharei semanalmente minha evolução, meus projetos e meus aprendizados ao longo da minha jornada na área de tecnologia. 🚀
+Tenho formação técnica em Informática e interesse em programação, desenvolvimento web, bancos de dados e Engenharia de Software.
+
+Atualmente, estudo tecnologias e conceitos de desenvolvimento de software. Também desenvolvo projetos práticos para aplicar meus conhecimentos e aprimorar minhas habilidades.
+
+Meu foco é aprender, desenvolver soluções e construir experiência na área de tecnologia.
+
+Objetivo profissional: conquistar minha primeira oportunidade na área de desenvolvimento de software e crescer profissionalmente como desenvolvedor.🚀
 
 ---
 
