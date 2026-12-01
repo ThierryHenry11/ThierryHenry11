@@ -1,8 +1,8 @@
 # ThierryHenry11
 
-**`👨‍💻 Desenvolvedor FullStack`**
+**`👨‍💻 Desenvolvedor Full Stack em formação`**
 
-**Estudante de Engenharia de Software | Desenvolvendo soluções web e aprimorando minhas habilidades em Front-end e Back-end.**
+**Estudante de Tecnologia em Sistemas para Internet (TSI) no IFPR | Interessado em Engenharia de Software, desenvolvimento web e tecnologias Front-end e Back-end.**
 
 ---
 
